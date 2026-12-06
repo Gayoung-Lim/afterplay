@@ -1,0 +1,502 @@
+[
+ {
+  "example_id": "EX001",
+  "text": "좁은 길에서 굴렀더니 벽에 박혀서 못 움직임 ㅅㅂ 이거 어케 빠져나옴 아 ㅅㅄㅄㅄㅄㅂ 지금이게 몇시간째야 아 시바아아아알",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX002",
+  "text": "상점에 템 팔았는데 골드가 오히려 줄어들엇음요 실화;",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX003",
+  "text": "보스 잡고도 문 안 열리는데 뭐임? 다음 맵 못 가서 20분째 갇혀있음 시간낭비ㄹㅈㄷ",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX004",
+  "text": "인벤 자동정렬 좀 넣어줘요. 템 쌓이면 찾느라 시간 다 날림.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX005",
+  "text": "자막 크기 조절 어디 없음? 글씨 너무 작아서 눈 빠지겠음 ㅠ",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX006",
+  "text": "맵에 마지막 방문 위치 찍히면 개편할 듯. 매번 길 잃음.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX007",
+  "text": "하수구 분위기 뭐냐 ㄷㄷ 음산한 느낌 개잘 살렸네.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX008",
+  "text": "보스 브금은 진짜 미쳤다. 전투하다가 음악 때문에 소름 돋음ㅋㅋ",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX009",
+  "text": "NPC 말투 다 다른 거 좋음. 대사 보는 맛이 있네.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX010",
+  "text": "업뎃 언제임? 뭐 어디올라온건지 알 수ㅏ가 없네",
+  "category": "other"
+ },
+ {
+  "example_id": "EX011",
+  "text": "세이브 파일 대체 어디 저장됨? 폴더 위치 좀 알려주셈.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX012",
+  "text": "정식 출시하면 스팀만 나옴? 콘솔도 지원하는지 궁금.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX013",
+  "text": "저장 완료 떴는데 다시 켜니까 진행한 게 싹 날아갔음. ㅅㅂ 세이브 왜 이럼",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX014",
+  "text": "튜토에서 문 열라길래 버튼 눌렀는데 아무 반응이 없음. 여기서 진행 막힘.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX015",
+  "text": "보스 피 0 만들었는데 안 죽음ㅋㅋ 실화인가. 전투가 안 끝난다니까요? 샤갈",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX016",
+  "text": "밝기 바꿔놓으면 설정 다시 들어갔을 때 원상복구됨. 적용 버튼은 장식임?",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX017",
+  "text": "지도 열었다 닫으면 퀘스트 표시가 증발함. 이거 버그임??",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX018",
+  "text": "창고에서 가방으로 옮긴 템이 가끔 사라져요. 제 장비 어디 감...",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX019",
+  "text": "무기 때릴 때 효과음 아예 안 나는 구간 있음. 이어폰 문제인 줄 알았네.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX020",
+  "text": "퀘스트 완료하고 NPC 찾는데 걔가 맵에서 사라짐. 보상 못 받고 멈춰 있음.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX021",
+  "text": "대사 선택하고 나면 화면이 그대로 멈춤. ㅅㅂ 버튼 아무리 눌러도 다음 대사 안 나와요.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX022",
+  "text": "장비 갈아꼈더니 손에 무기가 안 보임ㅋㅋ 허공에 칼 휘두르는 중.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX023",
+  "text": "계단 끝에서 점프했다가 맵 바닥 뚫고 떨어짐. 복구 방법 없음?",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX024",
+  "text": "HP는 분명 0인데 체력바가 남아있다고 뜸. 표시가 이상한 듯.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX025",
+  "text": "아까 죽인 파리가 방 안에서 다시 스폰됨; 나가지도 않았는데 왜 살아나는데",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX026",
+  "text": "체크포인트 찍었는데 죽으니까 한참 전으로 보냄 스갈;;",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX027",
+  "text": "아이템 하나 줍고 인벤 보니 두 개 들어왔음. 복사 버그 같음 개꿀야르. 내가 이 스튜디오 좋아하니까 말해주는거다.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX028",
+  "text": "사다리 내려가다 중간에 붙어서 꼼짝 못 함. 위도 아래도 안 움직여요.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX029",
+  "text": "컷신 한 번 봐서 스킵했는데 또 재생됨ㅋㅋ 이 지랄 계속하는 거임?",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX030",
+  "text": "물건 세 개 팔았는데 돈은 두 개 판ㄴ 돈만 들어옴. 개츠열받네 빨리 고쳐라버그",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX031",
+  "text": "해상도 만졌더니 화면 까매지고 안 돌아옴. 이거 재설치해야 됨? ㅅㅂ아 열받누",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX032",
+  "text": "미션 위치까지 왔는데 목표가 안 바뀜. 다음 퀘스트 아예 안 뜨네요.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX033",
+  "text": "때리는 이펙트는 터지는데 데미지가 0임;; 허공 공격 판정인 거 같음.",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX034",
+  "text": "한국어 설정인데 메뉴가 □□□ 이런 식으로 깨져 나와요. 번역 글꼴 문제?",
+  "category": "bug_report"
+ },
+ {
+  "example_id": "EX035",
+  "text": "세이브 슬롯 한 칸인 거 개에바... 여러 개 좀 만들어줘 분기 못 봄.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX036",
+  "text": "자동저장될 때 표시 하나만 띄워주면 안 됨? 저장 중인지 모르겠어.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX037",
+  "text": "패드 키 배치 좀 바꾸게 해줘요. 공격/회피 위치 너무 적응 안 됨.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX038",
+  "text": "이전 대사 로그 있었으면 좋겠음. 한 줄 놓치면 다시 못 보는 거 너무 아까움.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX039",
+  "text": "전투 카메라 흔들림 끄는 옵션 제발... 멀미 날 거 같음;",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX040",
+  "text": "처음 보는 몹은 패턴 힌트라도 살짝 줬으면. 바로 두들겨 맞고 뒤짐ㅋㅋ",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX041",
+  "text": "미니맵에 내 위치랑 보는 방향 좀 표시해 줘. 길치라 죽겠음.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX042",
+  "text": "퀘스트 목록에서 진행 중인 것만 따로 볼 수 있게 해주면 편할 듯.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX043",
+  "text": "회복템 단축키 등록 기능 원함. 싸우다가 인벤 열면 바로 맞아 죽음.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX044",
+  "text": "마우스 감도 단계 좀 더 촘촘하게 해주셈. 지금은 너무 확 바뀜.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX045",
+  "text": "상호작용 가능한 물건 테두리라도 띄워줘요. 배경이랑 구별이 안 돼.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX046",
+  "text": "데미지 숫자 표시 on/off 옵션 있으면 좋겠다. 난 숫자 뜨는 게 편함.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX047",
+  "text": "자막 배경 투명도 조절되면 좋겠음. 검은 박스가 화면 너무 가려.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX048",
+  "text": "선택지 고르기 전에 저장 가능하게 해주면 안 되나? 분기 확인하고 싶음.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX049",
+  "text": "보스 재도전할 때마다 그 긴 길 또 뛰어야 함? ㅈㄴ 지루하니까 바로 앞에서 재시작 좀.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX050",
+  "text": "수집품 도감 좀 넣자. 어디까지 주웠는지 진짜 기억 안 남.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX051",
+  "text": "달리기 키 토글로 바꾸는 옵션 없어요? 계속 누르기 손 아픔 ㅠ",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX052",
+  "text": "죽고 나서 떨군 템 위치 지도에 찍히면 좋겠음. 어디서 죽었는지 까먹음.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX053",
+  "text": "패드 진동 강도 조절 기능 좀. 진동 너무 세서 손 저림ㅋㅋ",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX054",
+  "text": "어두운 맵에서 윤곽선 강조 모드 있으면 좋겠어요. 뭐가 뭔지 안 보임.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX055",
+  "text": "이미 본 긴 컷신은 2회차부터 스킵하게 해줘... 또 보려니 현기증 남.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX056",
+  "text": "상점에서 같은 물건 여러 개 한 번에 사게 좀 해줘요. 한 개씩 클릭하는 거 존나 귀찮음.",
+  "category": "feature_request"
+ },
+ {
+  "example_id": "EX057",
+  "text": "처음엔 조작 빡셌는데 익숙해지니까 타격감 존나 찰짐. 전투 손맛 좋다.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX058",
+  "text": "마을 들어갈 때 들리는 소리 개좋음. 진짜 사람 사는 데 온 느낌.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX059",
+  "text": "NPC들 반응 다 달라서 대화 하나하나 눌러보게 됨ㅋㅋ 재밌네.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX060",
+  "text": "어두운 골목 네온 조명 분위기 미쳤음. 진짜 ㅈㄴ 예뻐서 스샷만 열 장 찍었다.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX061",
+  "text": "죽고 다시 시작할 때 로딩 짧은 거 진짜 좋다. 흐름 안 끊김.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX062",
+  "text": "적 공격 모션이 읽혀서 패턴 배우는 맛 있음. 이건 잘 만들었네.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX063",
+  "text": "아이템 설명 읽다 보니 소소한 설정 다 연결돼 있음ㅋㅋ 이런 디테일 좋아.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX064",
+  "text": "엔딩 보고 멍 때림... 연출 GOAT.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX065",
+  "text": "주인공 표정 연기 너무 자연스러움 ㅠ 감정선 몰입 잘 됨.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX066",
+  "text": "처음엔 무서워서 못 돌아다녔는데 탐험할수록 개재밌음.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX067",
+  "text": "보스 디자인 누가 했냐. 생긴 거랑 움직임 다 독특해서 안 잊힘ㅋㅋ",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX068",
+  "text": "어렵긴 한데 연습하면 깨지는 밸런스 좋음. 억까 느낌이 별로 없음.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX069",
+  "text": "UI 생각보다 깔끔하네. 설정 찾느라 헤맬 일이 없음.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX070",
+  "text": "소리가 과하지 않은데 공간감 장난 아님. 이어폰 끼고 하니까 좋네.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX071",
+  "text": "중요한 순간에 브금 딱 끊기는 연출... 와 씨발 소름 돋음.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX072",
+  "text": "튜토가 구구절절 설명 안 해서 좋았음. 직접 만지면서 배우는 게 편해.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX073",
+  "text": "지역마다 색감 확 바뀌는 거 좋다. 돌아다니는 맛이 살아있음.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX074",
+  "text": "캐릭터 이름이랑 말투 개성 확실함ㅋㅋ 몇 명은 아직도 기억남.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX075",
+  "text": "스킬 조합하는 맛 있어서 같은 몹 여러 번 잡아도 안 질림.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX076",
+  "text": "맵 구석에 보상 숨겨둔 거 아주 악질인데 좋음ㅋㅋ 존나 뒤지게 만듦.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX077",
+  "text": "회피 입력 반응 빠른 게 진짜 장점. 타이밍 맞춰 피하면 손맛 개좋음.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX078",
+  "text": "인디 규모인데 연출이랑 세계관이 꽤 탄탄함. 솔직히 기대 이상이었음.",
+  "category": "praise"
+ },
+ {
+  "example_id": "EX079",
+  "text": "체험판 어디서 받음? 공식 링크 좀",
+  "category": "other"
+ },
+ {
+  "example_id": "EX080",
+  "text": "정식 버전 얼마에 나오는 거임? 가격 떴나요?",
+  "category": "other"
+ },
+ {
+  "example_id": "EX081",
+  "text": "맥북에서도 돌아가요? 윈도우밖에 안 되는지 궁금.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX082",
+  "text": "지금 받은 빌드 버전 몇임? 최신판인지 확인 좀.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX083",
+  "text": "공식 디코 있으면 초대 링크 던져주셈.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX084",
+  "text": "패치노트 어디서 봐요? 업뎃 내용 모아둔 곳 있나",
+  "category": "other"
+ },
+ {
+  "example_id": "EX085",
+  "text": "이거 플레이 영상 유튜브 올려도 됨? 정책 궁금함.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX086",
+  "text": "테스터 신청 언제까지 받아요? 마감 날짜 알려줘.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX087",
+  "text": "스팀 상점 페이지 오픈 날짜 나왔음?",
+  "category": "other"
+ },
+ {
+  "example_id": "EX088",
+  "text": "개발팀에 직접 메일 보내려면 주소 어디서 찾음?",
+  "category": "other"
+ },
+ {
+  "example_id": "EX089",
+  "text": "아트북이나 OST 따로 팔 계획 있어요? 그냥 궁금해서.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX090",
+  "text": "얼리버드 구매 특전 같은 거 있음? 공지 못 찾겠음.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX091",
+  "text": "이 게임 몇 세 이용가임? 등급 정보 나온 거 있냐",
+  "category": "other"
+ },
+ {
+  "example_id": "EX092",
+  "text": "최소 사양 어디서 봄? 내 노트북으로 될지 모르겠음.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX093",
+  "text": "한국어 말고 무슨 언어 지원함? 지원 언어 목록 궁금.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX094",
+  "text": "이번 테스트 서버 몇 시에 닫힘? 시간 공지 있었음?",
+  "category": "other"
+ },
+ {
+  "example_id": "EX095",
+  "text": "후원자 이름 크레딧에 어떻게 올라가요? 닉네임도 됨?",
+  "category": "other"
+ },
+ {
+  "example_id": "EX096",
+  "text": "공식 트위터나 인스타 계정 있음? 링크 좀요.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX097",
+  "text": "지원하는 패드가 뭔지 리스트 있나? 듀얼센스도 됨?",
+  "category": "other"
+ },
+ {
+  "example_id": "EX098",
+  "text": "게임 방송해도 되나요? 스트리밍 가이드 있으면 알려줘요.",
+  "category": "other"
+ },
+ {
+  "example_id": "EX099",
+  "text": "버그 제보는 디코에 쓰면 됨? 어디다 올려야 개발진이 봄?",
+  "category": "other"
+ },
+ {
+  "example_id": "EX100",
+  "text": "세이브 파일 설치 폴더에 있음? 유저 폴더에 있음? 위치만 알려줘.",
+  "category": "other"
+ }
+]
