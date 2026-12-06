@@ -48,8 +48,9 @@ RUN pip install --no-cache-dir huggingface_hub
 COPY download_models.py /tmp/download_models.py
 
 RUN python /tmp/download_models.py \
-    && find /opt/models -type d -name .cache \
-       -prune -exec rm -rf {} +
+    && rm -rf /opt/models/qwen/.cache \
+              /opt/models/sentiment/.cache \
+              /tmp/huggingface
 
 # Stage 3: Lambda runtime
 FROM public.ecr.aws/lambda/python:3.12
