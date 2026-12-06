@@ -1,0 +1,20 @@
+
+{
+    "resource": "/feedback/analyze",
+    "path": "/feedback/analyze",
+    "httpMethod": "POST",
+    "headers": {
+        "Content-Type": "application/json"
+    },
+    "requestContext": {
+        "authorizer": {
+            "claims": {
+                "sub": "test-user",
+                "cognito:groups": "admin"
+            }
+        }
+    },
+    "body": "{\"request_id\":\"550e8400-e29b-41d4-a716-446655440000\",\"input\":\"보스전에서 회피 버튼을 누르면 캐릭터가 멈춰버립니다. 재접속해도 진행이 불가능합니다.\"}",
+    "isBase64Encoded": false
+}
+

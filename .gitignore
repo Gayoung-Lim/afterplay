@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+
+# AI models
+*.gguf
+*.onnx
+*.onnx_data
+*.safetensors
+*.pt
+*.pth
+*.bin
+models/
+model/
+.cache/
+
+# Build artifacts
+build/
+dist/
+*.zip
+*.egg-info/
+
+# AWS credentials
+.aws/
+credentials

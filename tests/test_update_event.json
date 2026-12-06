@@ -1,0 +1,20 @@
+
+{
+    "resource": "/feedback/{request_id}",
+    "path": "/feedback/550e8400-e29b-41d4-a716-446655440000",
+    "httpMethod": "PATCH",
+    "pathParameters": {
+        "request_id": "550e8400-e29b-41d4-a716-446655440000"
+    },
+    "requestContext": {
+        "authorizer": {
+            "claims": {
+                "sub": "test-user",
+                "cognito:groups": "admin"
+            }
+        }
+    },
+    "body": "{\"category\":\"feature_request\",\"sentiment\":\"neutral\",\"needs_review\":false,\"revision\":1}",
+    "isBase64Encoded": false
+}
+

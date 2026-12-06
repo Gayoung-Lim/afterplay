@@ -1,0 +1,23 @@
+
+{
+    "resource": "/feedback",
+    "path": "/feedback",
+    "httpMethod": "GET",
+    "pathParameters": null,
+    "queryStringParameters": {
+        "limit": "20",
+        "sort": "desc",
+        "category": "bug_report"
+    },
+    "requestContext": {
+        "authorizer": {
+            "claims": {
+                "sub": "test-user",
+                "cognito:groups": "admin"
+            }
+        }
+    },
+    "body": null,
+    "isBase64Encoded": false
+}
+

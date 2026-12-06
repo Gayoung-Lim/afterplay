@@ -1,0 +1,14 @@
+.git
+__pycache__
+*.pyc
+.venv
+venv
+.env
+.cache
+models/
+model/
+*.gguf
+*.onnx
+*.safetensors
+*.pt
+*.bin
