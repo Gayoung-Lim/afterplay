@@ -27,16 +27,20 @@ RUN cmake \
     -DGGML_NATIVE=OFF \
     -DGGML_CUDA=OFF \
     -DGGML_BACKEND_DL=OFF \
-    -DLLAMA_BUILD_EXAMPLES=OFF \
-    -DLLAMA_BUILD_TOOLS=ON \
-    -DLLAMA_CURL=OFF \
+    -DLLAMA_OPENSSL=OFF \
+    -DLLAMA_BUILD_COMMON=ON \
     -DLLAMA_BUILD_SERVER=ON \
-    -DLLAMA_BUILD_TESTS=OFF
+    -DLLAMA_BUILD_TOOLS=ON \
+    -DLLAMA_BUILD_TESTS=OFF \
+    -DLLAMA_BUILD_EXAMPLES=OFF \
+    -DLLAMA_BUILD_UI=OFF \
+    -DLLAMA_USE_PREBUILT_UI=OFF
 
 RUN cmake --build /build/llama.cpp/build \
     --config Release \
     --target llama-server \
     -j 4
+
 
 # Stage 2: Download model files
 FROM public.ecr.aws/lambda/python:3.12 AS models
