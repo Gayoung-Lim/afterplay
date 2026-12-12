@@ -1,7 +1,7 @@
-"""Drop-in replacement for llm_engine + sentiment_engine in inference/core/.
+"""E5 analysis engine used by services/analysis_service.py (replaces the former Qwen + sentiment engines).
 
-Same output keys as the current LLMOutput (category, summary, keywords, evidence) plus
-category_confidence, needs_review, similar_feedback and the embedding for storage. No sentiment.
+Returns category, category_confidence, category_probabilities, needs_review, keywords, summary, evidence,
+similar_feedback and the embedding (base64 float16) for storage. No sentiment.
 Load once per Lambda execution environment (module level), reuse while warm.
 """
 import base64
