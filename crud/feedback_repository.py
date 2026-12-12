@@ -150,13 +150,6 @@ def list_feedback(filters: dict) -> dict:
             )
         )
 
-    if filters["sentiment"]:
-        conditions.append(
-            Attr("sentiment").eq(
-                filters["sentiment"]
-            )
-        )
-
     if filters["keyword"]:
         keyword = filters["keyword"]
 
@@ -207,8 +200,7 @@ def list_feedback(filters: dict) -> dict:
     fields = (
         "request_id",
         "category",
-        "sentiment",
-        "sentiment_confidence",
+        "category_confidence",
         "summary",
         "keywords",
         "needs_review",
@@ -280,17 +272,14 @@ def update_feedback(
             f"{name} = {variable}"
         )
 
-    # Model confidence no longer describes
-    # the label if a human replaces it.
-    if "sentiment" in updates:
-        names["#sentiment_confidence"] = (
-            "sentiment_confidence"
-        )
+    # Model confidence no longer describes the label if a human replaces it.
+    if "category" in updates:
+        names["#category_confidence"] = "category_confidence"
 
         values[":null"] = None
 
         expressions.append(
-            "#sentiment_confidence = :null"
+            "#category_confidence = :null"
         )
 
     try:
